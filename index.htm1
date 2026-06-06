@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TP TV</title>
+
+<style>
+body{
+margin:0;
+font-family:tahoma;
+background:#0b0f1a;
+color:white;
+direction:rtl;
+}
+
+header{
+background:#111827;
+padding:20px;
+text-align:center;
+font-size:24px;
+font-weight:bold;
+color:#00c2ff;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+.button{
+display:block;
+text-align:center;
+background:red;
+color:white;
+padding:18px;
+margin:20px 0;
+border-radius:12px;
+text-decoration:none;
+font-size:20px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.button:hover{
+background:#cc0000;
+transform:scale(1.02);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:12px;
+text-align:center;
+border:1px solid rgba(255,255,255,0.1);
+}
+
+.card:hover{
+background:rgba(0,194,255,0.1);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+📺 TP TV - شبکه اینترنتی
+</header>
+
+<div class="container">
+
+<h2 style="text-align:center;">به TP TV خوش آمدید</h2>
+
+<p style="text-align:center;opacity:0.8;">
+برای ورود به کانال و تماشای ویدیوها و لایو روی دکمه زیر کلیک کنید
+</p>
+
+<a class="button" href="https://youtube.com/@tp_television" target="_blank">
+▶ ورود به کانال TP TV در یوتیوب
+</a>
+
+<div class="grid">
+
+<div class="card">📺 پخش زنده</div>
+<div class="card">📢 واحد بازرگانی</div>
+<div class="card">🎬 برنامه‌ها</div>
+<div class="card">📡 آرشیو</div>
+<div class="card">🚧 آینده TP TV</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
